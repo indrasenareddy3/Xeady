@@ -1,0 +1,17 @@
+.B1{
+    font-size: large;
+    padding: 1rem;
+    width: 20rem;
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer;
+}
+.B1:hover{
+    background-color: white;
+    color: orangered;
+    border-color: orangered;
+}
+.B2{
+    color: white;
+}

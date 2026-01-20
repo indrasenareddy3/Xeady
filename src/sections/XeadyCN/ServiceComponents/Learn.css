@@ -1,0 +1,10 @@
+.learn{
+    padding: 7px;  
+    background-color: white;
+    font-size: medium;
+}
+.learn:hover{
+    background-color: black;
+    cursor: pointer;
+    color: white;
+}

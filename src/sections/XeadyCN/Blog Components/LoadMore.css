@@ -1,0 +1,14 @@
+.load{
+    font-size: large;
+    padding: 1.3rem;
+    background-color: orangered;
+    color: white;
+    border: 1px solid white;
+    width: 17rem;
+}
+.load:hover{
+    background-color: white;
+    color: orangered;
+    cursor: pointer;
+    border: 1px solid orangered;
+}

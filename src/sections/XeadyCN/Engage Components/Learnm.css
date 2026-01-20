@@ -1,0 +1,13 @@
+.l1{
+    padding: 0.6rem;
+    background-color:white;
+    color: black;
+    font-size: medium;
+    cursor: pointer;
+    border: 1px solid grey;
+}
+.l1:hover{
+    background-color: orangered;
+    color: white;
+    border: 1px solid white;
+}

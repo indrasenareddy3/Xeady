@@ -1,0 +1,19 @@
+.c1{
+    font-size: medium;
+    padding: 1.2rem;
+    width: 18rem;
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer;
+   margin-top: 6rem;
+   
+}
+.c1:hover{
+    background-color: white;
+    color: orangered;   
+    border-color: orangered;
+}
+.c2{
+    color:white;
+}

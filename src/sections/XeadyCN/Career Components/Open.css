@@ -1,0 +1,33 @@
+.Open{
+    font-size: larger;
+    padding: 1.6rem;
+   
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer;
+  justify-content: center;
+  margin-top: 20rem;
+}
+.Open:hover{
+    background-color: white;
+    color: orangered;
+    border-color: orangered;
+}
+.Apply{
+    font-size: larger;
+    padding: 1rem;
+   width: 25%;
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer;
+   margin-top: 2rem;
+   border-color: white;
+   
+}
+.Apply:hover{
+    background-color: white;
+    color: orangered;
+    border-color: orangered;
+}

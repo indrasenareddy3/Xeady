@@ -1,0 +1,21 @@
+.rm{
+    font-size: medium;
+    padding: 0.5rem;
+    background-color: white;
+    color: orangered;
+    border-color:orangered;
+    cursor: pointer;
+    border-radius: 3px;
+}
+.rm:hover{
+    color: white;
+    background-color: orangered;
+}
+.ag{
+    color: grey;
+    font-size: medium;
+}
+.ag:hover{
+    color: black;
+   
+}

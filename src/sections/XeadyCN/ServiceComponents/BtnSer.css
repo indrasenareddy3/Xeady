@@ -1,0 +1,20 @@
+.btn{
+    font-size: large;
+    padding: 1.2rem;
+    width: 16rem;
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer; 
+   border-color: seashell;
+  
+}
+.btn:hover{
+    background-color: white;
+    color: orangered;
+    border-color: orangered;
+}
+.Sect{
+    color: rgb(22, 21, 21);
+   
+}

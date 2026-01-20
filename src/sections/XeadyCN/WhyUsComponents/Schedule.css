@@ -1,0 +1,21 @@
+.sche{
+    font-size: medium;
+    padding: 1.2rem;
+    width: 18rem;
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer;
+   
+}
+.sche:hover{
+    background-color: white;
+    color: orangered;   
+    border-color: orangered;
+}
+.S1{
+    color:white;
+}
+.Part{
+    background: linear-gradient(to left, black,	#002366);
+}

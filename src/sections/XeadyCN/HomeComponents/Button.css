@@ -1,0 +1,19 @@
+.sec4btn{
+    font-size: small;
+    padding: 0.6rem;
+    width: 10rem;
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer;
+  margin-top: -23px;
+   border-color: white;
+}
+.sec4btn:hover{
+    background-color: white;
+    color: orangered;
+    border-color: orangered;
+}
+.Sec4{
+    color: white;
+}

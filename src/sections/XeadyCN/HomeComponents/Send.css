@@ -1,0 +1,17 @@
+.BookButton{
+    font-size: medium;
+    padding: 1rem;
+    width: 14rem;
+   color: white;
+   background-color: orangered;
+   border-radius: 7px;
+   cursor: pointer;
+}
+.BookButton:hover{
+    background-color: white;
+    color: orangered;
+    border-color: orangered;
+}
+.Sec1{
+    color: black;
+}

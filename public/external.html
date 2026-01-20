@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VC Card UI</title>
+    <style>
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center; /* Center the grid items */
+      }
+
+      .card {
+        flex: 1 1 calc(33.333% - 20px);
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        overflow: hidden;
+        text-align: center;
+        padding: 20px;
+        box-sizing: border-box; /* Ensure padding is included in width calculations */
+      }
+
+      .card .image-row {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .card img {
+        width: calc(33.333% - 10px); /* Ensure three images fit in one row */
+        height: auto;
+      }
+
+      .card h6 {
+        margin-top: 10px;
+        font-size: 1.25rem;
+      } /* Media query for mobile view */
+      @media (max-width: 600px) {
+        .card .image-row {
+          flex-direction: column;
+          align-items: center;
+        }
+        .card img {
+          width: 100%;
+          margin-bottom: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="grid">
+        <div class="card">
+          <div class="image-row">
+            <img
+              src="https://media.licdn.com/dms/image/C4E03AQFqja8HrzHsdw/profile-displayphoto-shrink_800_800/0/1657605606547?e=1727913600&v=beta&t=LU5_CnzDt7_L__CTgSig_BqcoXzcmCmvySdWm1CNYxg"
+              alt="Brand 1"
+            />
+            <img src="/Images/Logo1.jpg" alt="Brand 1" />
+            <img src="/Images/Logo2.jpg" alt="Brand 2" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
